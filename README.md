@@ -5,7 +5,7 @@ Aidan Bolger and Kayden Chung | University of Guelph
 This project compares 50 ChatGPT-generated pytest suites with 100 Pynguin suites across five Python standard-library modules: `colorsys`, `fnmatch`, `textwrap`, `graphlib`, and `string`. The study measures repeatability, coverage, and seeded-fault detection.
 
 ## Report
-[Does_the_Same_Prompt_Give_the_Same_Tests__Measuring_the_Repeatability_of_LLM_Generated_Unit_Tests]()
+[Does_the_Same_Prompt_Give_the_Same_Tests__Measuring_the_Repeatability_of_LLM_Generated_Unit_Tests](https://github.com/AidanBolger/llm-unit-test-repeatability/blob/main/Does_the_Same_Prompt_Give_the_Same_Tests__Measuring_the_Repeatability_of_LLM_Generated_Unit_Tests.pdf)
 
 ## Study design
 
