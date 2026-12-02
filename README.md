@@ -4,6 +4,9 @@ Aidan Bolger and Kayden Chung | University of Guelph
 
 This project compares 50 ChatGPT-generated pytest suites with 100 Pynguin suites across five Python standard-library modules: `colorsys`, `fnmatch`, `textwrap`, `graphlib`, and `string`. The study measures repeatability, coverage, and seeded-fault detection.
 
+## Report
+[Does_the_Same_Prompt_Give_the_Same_Tests__Measuring_the_Repeatability_of_LLM_Generated_Unit_Tests]()
+
 ## Study design
 
 - **ChatGPT** — 10 fresh chats per module using the same prompt and default settings. The model was GPT-6 in ChatGPT Free on December 1, 2026. Appendix B of the paper contains the prompt template.
