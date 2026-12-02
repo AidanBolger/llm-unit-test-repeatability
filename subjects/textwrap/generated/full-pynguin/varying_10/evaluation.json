@@ -1,0 +1,845 @@
+{
+  "suite": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\generated\\full-pynguin\\varying_10\\test_subject_textwrap.py",
+  "original_runs": [
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\subject_textwrap.py",
+      "tests": {
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_1": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_3": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_6": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_8": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_10": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_11": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_12": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_13": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_16": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_17": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_18": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_19": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_20": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": ".x....x.x.xxx....x...                                                    [100%]\n14 passed, 7 xfailed in 0.18s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\subject_textwrap.py",
+      "tests": {
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_1": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_3": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_6": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_8": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_10": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_11": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_12": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_13": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_16": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_17": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_18": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_19": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_20": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": ".x....x.x.xxx....x...                                                    [100%]\n14 passed, 7 xfailed in 0.16s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\subject_textwrap.py",
+      "tests": {
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_1": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_3": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_6": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_8": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_10": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_11": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_12": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_13": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_16": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_17": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_18": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_19": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_20": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": ".x....x.x.xxx....x...                                                    [100%]\n14 passed, 7 xfailed in 0.15s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\subject_textwrap.py",
+      "tests": {
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_1": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_3": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_6": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_8": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_10": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_11": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_12": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_13": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_16": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_17": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_18": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_19": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_20": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": ".x....x.x.xxx....x...                                                    [100%]\n14 passed, 7 xfailed in 0.15s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\subject_textwrap.py",
+      "tests": {
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_1": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_3": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_6": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_8": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_10": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_11": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_12": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_13": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_16": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_17": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_18": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_19": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_20": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": ".x....x.x.xxx....x...                                                    [100%]\n14 passed, 7 xfailed in 0.15s\n"
+    }
+  ],
+  "stable_pass_ids": [
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_0",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_13",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_14",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_16",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_18",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_19",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_2",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_20",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_3",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_4",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_5",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_7",
+    "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_9"
+  ],
+  "varying_outcome_ids": [],
+  "coverage": {
+    "covered_lines": 136,
+    "num_statements": 163,
+    "percent_covered": 76.34854771784232,
+    "percent_covered_display": "76",
+    "missing_lines": 27,
+    "excluded_lines": 0,
+    "percent_statements_covered": 83.43558282208589,
+    "percent_statements_covered_display": "83",
+    "num_branches": 78,
+    "num_partial_branches": 14,
+    "covered_branches": 48,
+    "missing_branches": 30,
+    "percent_branches_covered": 61.53846153846154,
+    "percent_branches_covered_display": "62"
+  },
+  "faults": {
+    "fault_01": {
+      "status": "detected",
+      "failing_test_ids": [
+        "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\faults\\fault_01\\subject_textwrap.py",
+        "tests": {
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_13": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_14": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_16": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_18": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_19": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_2": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_20": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_3": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_4": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_5": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_9": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "...F..........                                                           [100%]\n================================== FAILURES ===================================\n___________________________________ test_15 ___________________________________\n\n    def test_15():\n        var_1 = 2452\n        var_49 = subject_textwrap_.shorten(\n            text='_munge_whitespace(text : string) -> string\\n\\n        Munge whitespace in text: expand tabs and convert all other\\n        whitespace characters to spaces.  Eg. \" foo\\\\tbar\\\\n\\\\nbaz\"\\n        becomes \" foo    bar  baz\".\\n        ',\n            width=var_1,\n        )\n        assert (\n            var_49\n            == '_munge_whitespace(text : string) -> string Munge whitespace in text: expand tabs and convert all other whitespace characters to spaces. Eg. \" foo\\\\tbar\\\\n\\\\nbaz\" becomes \" foo bar baz\".'\n        )\n        var_50 = lambda *args, **kwargs: \"9O\"\n        var_51 = subject_textwrap_.TextWrapper(\n            initial_indent=var_49,\n            expand_tabs=var_49,\n            fix_sentence_endings=var_50,\n            break_long_words=var_1,\n        )\n        assert var_51.width == 70\n        assert var_51.replace_whitespace is True\n        assert var_51.drop_whitespace is True\n        assert var_51.break_on_hyphens is True\n        assert var_51.tabsize == 8\n        assert var_51.placeholder == \" [...]\"\n        assert subject_textwrap_.TextWrapper.sentence_end_re == re.compile(\n            \"[a-z][\\\\.\\\\!\\\\?][\\\\\\\"\\\\']?\\\\Z\"\n        )\n        var_52 = var_51.fill(text=\"TextWrapper+Eg.+shorten\")\n>       assert (\n            var_52\n            == '_munge_whitespace(text : string) -> string Munge whitespace in text: expand tabs and convert all other whitespace characters to spaces. Eg. \" foo\\\\tbar\\\\n\\\\nbaz\" becomes \" foo bar baz\".T\\nextWrapper+Eg.+shorten'\n        )\nE       assert '_munge_white...r+Eg.+shorten' == '_munge_white...r+Eg.+shorten'\nE         \nE         Skipping 173 identical leading characters in diff, use -v to show\nE         - bar baz\".T\nE         + bar baz\".Te\nE         ?           +\nE         - extWrapper+Eg.+shorten\nE         ? -\nE         + xtWrapper+Eg.+shorten\n\ngenerated\\full-pynguin\\varying_10\\test_subject_textwrap.py:262: AssertionError\n=========================== short test summary info ===========================\nFAILED generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15 - ...\n1 failed, 13 passed in 0.12s\n"
+      }
+    },
+    "fault_02": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\faults\\fault_02\\subject_textwrap.py",
+        "tests": {
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_13": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_14": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_16": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_18": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_19": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_2": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_20": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_3": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_4": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_5": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_9": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "..............                                                           [100%]\n14 passed in 0.05s\n"
+      }
+    },
+    "fault_03": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\faults\\fault_03\\subject_textwrap.py",
+        "tests": {
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_13": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_14": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_15": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_16": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_18": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_19": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_2": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_20": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_3": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_4": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_5": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_10/test_subject_textwrap.py::test_9": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "..............                                                           [100%]\n14 passed in 0.05s\n"
+      }
+    }
+  }
+}

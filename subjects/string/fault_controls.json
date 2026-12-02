@@ -1,0 +1,223 @@
+{
+  "suite": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\test_fault_controls.py",
+  "original_runs": [
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\subject_string.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\subject_string.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\subject_string.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\subject_string.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\subject_string.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    }
+  ],
+  "stable_pass_ids": [
+    "test_fault_controls.py::test_fault_01",
+    "test_fault_controls.py::test_fault_02",
+    "test_fault_controls.py::test_fault_03"
+  ],
+  "varying_outcome_ids": [],
+  "coverage": {
+    "covered_lines": 65,
+    "num_statements": 150,
+    "percent_covered": 32.870370370370374,
+    "percent_covered_display": "33",
+    "missing_lines": 85,
+    "excluded_lines": 0,
+    "percent_statements_covered": 43.333333333333336,
+    "percent_statements_covered_display": "43",
+    "num_branches": 66,
+    "num_partial_branches": 6,
+    "covered_branches": 6,
+    "missing_branches": 60,
+    "percent_branches_covered": 9.090909090909092,
+    "percent_branches_covered_display": "9"
+  },
+  "faults": {
+    "fault_01": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_01"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\faults\\fault_01\\subject_string.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "F..                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_01 ________________________________\n\n    def test_fault_01():\n>       assert subject.capwords('red-blue', '-') == 'Red-Blue'\nE       AssertionError: assert 'Red Blue' == 'Red-Blue'\nE         \nE         - Red-Blue\nE         ?    ^\nE         + Red Blue\nE         ?    ^\n\ntest_fault_controls.py:6: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_01 - AssertionError: assert 'Red Bl...\n1 failed, 2 passed in 0.07s\n"
+      }
+    },
+    "fault_02": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_02"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\faults\\fault_02\\subject_string.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": ".F.                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_02 ________________________________\n\n    def test_fault_02():\n>       assert subject.Template('$x').substitute({'x': 'old'}, x='new') == 'new'\nE       AssertionError: assert 'old' == 'new'\nE         \nE         - new\nE         + old\n\ntest_fault_controls.py:10: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_02 - AssertionError: assert 'old' =...\n1 failed, 2 passed in 0.07s\n"
+      }
+    },
+    "fault_03": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_03"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\faults\\fault_03\\subject_string.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "..F                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_03 ________________________________\n\n    def test_fault_03():\n>       assert subject.Template('$x $y').safe_substitute(x='hi') == 'hi $y'\nE       AssertionError: assert 'hi ' == 'hi $y'\nE         \nE         - hi $y\nE         ?    --\nE         + hi\n\ntest_fault_controls.py:14: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_03 - AssertionError: assert 'hi ' =...\n1 failed, 2 passed in 0.07s\n"
+      }
+    }
+  }
+}

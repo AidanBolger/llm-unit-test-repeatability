@@ -1,0 +1,26 @@
+{
+  "module": "graphlib",
+  "source_path": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\graphlib.py",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "original_sha256": "dc2b431ff5f185938d71c0435b1fa98a34a7c3d7207e1d3f610bc21d5785c0a4",
+  "faults": {
+    "fault_01": {
+      "function": "prepare",
+      "before": "if cycle:",
+      "after": "if False and cycle:",
+      "sha256": "12a472d2d9f223748ef1732a7e70e1d67290cf41d6215a8a9f77bd30d25d9e3f"
+    },
+    "fault_02": {
+      "function": "done",
+      "before": "if successor_info.npredecessors == 0:",
+      "after": "if successor_info.npredecessors == 1:",
+      "sha256": "48ffa9ed92967601b1d098ad31b812873ead8b1726fddb65edc1e735afc40e1a"
+    },
+    "fault_03": {
+      "function": "get_ready",
+      "before": "return result",
+      "after": "return result[:1]",
+      "sha256": "09d71c7a59b7cfc7dcb7c47afc331580090f18d107f1dec0521f40ba5bcde651"
+    }
+  }
+}

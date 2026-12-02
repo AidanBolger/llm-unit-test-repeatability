@@ -1,0 +1,752 @@
+{
+  "suite": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\generated\\full-pynguin\\fixed_8\\test_subject_graphlib.py",
+  "original_runs": [
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\subject_graphlib.py",
+      "tests": {
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_3": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_6": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_8": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_10": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_11": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_12": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_13": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_15": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_16": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_17": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "......x.x......xxx                                                       [100%]\n13 passed, 5 xfailed in 0.12s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\subject_graphlib.py",
+      "tests": {
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_3": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_6": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_8": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_10": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_11": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_12": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_13": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_15": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_16": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_17": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "......x.x......xxx                                                       [100%]\n13 passed, 5 xfailed in 0.11s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\subject_graphlib.py",
+      "tests": {
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_3": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_6": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_8": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_10": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_11": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_12": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_13": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_15": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_16": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_17": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "......x.x......xxx                                                       [100%]\n13 passed, 5 xfailed in 0.10s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\subject_graphlib.py",
+      "tests": {
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_3": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_6": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_8": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_10": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_11": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_12": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_13": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_15": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_16": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_17": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "......x.x......xxx                                                       [100%]\n13 passed, 5 xfailed in 0.11s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\subject_graphlib.py",
+      "tests": {
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_3": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_6": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_8": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_10": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_11": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_12": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_13": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_15": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_16": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_17": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "......x.x......xxx                                                       [100%]\n13 passed, 5 xfailed in 0.11s\n"
+    }
+  ],
+  "stable_pass_ids": [
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_0",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_1",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_10",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_11",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_12",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_13",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_14",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_2",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_3",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_4",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_5",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_7",
+    "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_9"
+  ],
+  "varying_outcome_ids": [],
+  "coverage": {
+    "covered_lines": 81,
+    "num_statements": 110,
+    "percent_covered": 67.0886075949367,
+    "percent_covered_display": "67",
+    "missing_lines": 29,
+    "excluded_lines": 0,
+    "percent_statements_covered": 73.63636363636364,
+    "percent_statements_covered_display": "74",
+    "num_branches": 48,
+    "num_partial_branches": 9,
+    "covered_branches": 25,
+    "missing_branches": 23,
+    "percent_branches_covered": 52.083333333333336,
+    "percent_branches_covered_display": "52"
+  },
+  "faults": {
+    "fault_01": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\faults\\fault_01\\subject_graphlib.py",
+        "tests": {
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_1": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_10": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_11": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_12": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_13": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_14": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_2": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_3": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_4": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_5": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_9": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": ".............                                                            [100%]\n13 passed in 0.04s\n"
+      }
+    },
+    "fault_02": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\faults\\fault_02\\subject_graphlib.py",
+        "tests": {
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_1": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_10": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_11": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_12": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_13": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_14": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_2": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_3": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_4": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_5": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_9": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": ".............                                                            [100%]\n13 passed in 0.04s\n"
+      }
+    },
+    "fault_03": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\faults\\fault_03\\subject_graphlib.py",
+        "tests": {
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_1": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_10": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_11": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_12": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_13": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_14": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_2": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_3": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_4": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_5": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/fixed_8/test_subject_graphlib.py::test_9": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": ".............                                                            [100%]\n13 passed in 0.04s\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "suite": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\generated\\full-pynguin\\varying_4\\test_subject_fnmatch.py",
+  "original_runs": [
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\subject_fnmatch.py",
+      "tests": {
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_3": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_4": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_5": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_6": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_8": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_10": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...xxx.....                                                              [100%]\n8 passed, 3 xfailed in 0.10s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\subject_fnmatch.py",
+      "tests": {
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_3": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_4": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_5": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_6": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_8": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_10": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...xxx.....                                                              [100%]\n8 passed, 3 xfailed in 0.09s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\subject_fnmatch.py",
+      "tests": {
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_3": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_4": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_5": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_6": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_8": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_10": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...xxx.....                                                              [100%]\n8 passed, 3 xfailed in 0.10s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\subject_fnmatch.py",
+      "tests": {
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_3": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_4": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_5": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_6": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_8": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_10": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...xxx.....                                                              [100%]\n8 passed, 3 xfailed in 0.10s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\subject_fnmatch.py",
+      "tests": {
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_2": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_3": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_4": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_5": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_6": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_8": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_9": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_10": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...xxx.....                                                              [100%]\n8 passed, 3 xfailed in 0.09s\n"
+    }
+  ],
+  "stable_pass_ids": [
+    "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_0",
+    "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_1",
+    "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_10",
+    "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_2",
+    "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_6",
+    "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_7",
+    "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_8",
+    "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_9"
+  ],
+  "varying_outcome_ids": [],
+  "coverage": {
+    "covered_lines": 66,
+    "num_statements": 119,
+    "percent_covered": 49.717514124293785,
+    "percent_covered_display": "50",
+    "missing_lines": 53,
+    "excluded_lines": 0,
+    "percent_statements_covered": 55.46218487394958,
+    "percent_statements_covered_display": "55",
+    "num_branches": 58,
+    "num_partial_branches": 6,
+    "covered_branches": 22,
+    "missing_branches": 36,
+    "percent_branches_covered": 37.93103448275862,
+    "percent_branches_covered_display": "38"
+  },
+  "faults": {
+    "fault_01": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\faults\\fault_01\\subject_fnmatch.py",
+        "tests": {
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_1": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_10": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_2": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_6": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_8": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_9": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "........                                                                 [100%]\n8 passed in 0.03s\n"
+      }
+    },
+    "fault_02": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\faults\\fault_02\\subject_fnmatch.py",
+        "tests": {
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_1": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_10": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_2": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_6": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_8": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_9": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "........                                                                 [100%]\n8 passed in 0.03s\n"
+      }
+    },
+    "fault_03": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\faults\\fault_03\\subject_fnmatch.py",
+        "tests": {
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_1": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_10": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_2": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_6": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_8": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_4/test_subject_fnmatch.py::test_9": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "........                                                                 [100%]\n8 passed in 0.03s\n"
+      }
+    }
+  }
+}

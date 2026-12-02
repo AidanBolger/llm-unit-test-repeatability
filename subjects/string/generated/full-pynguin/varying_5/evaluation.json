@@ -1,0 +1,679 @@
+{
+  "suite": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\generated\\full-pynguin\\varying_5\\test_subject_string.py",
+  "original_runs": [
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\subject_string.py",
+      "tests": {
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_2": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_3": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_6": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_8": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_9": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_10": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_11": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_12": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_13": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_15": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_16": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "..xx.....xxx.x.x.                                                        [100%]\n10 passed, 7 xfailed in 0.14s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\subject_string.py",
+      "tests": {
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_2": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_3": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_6": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_8": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_9": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_10": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_11": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_12": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_13": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_15": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_16": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "..xx.....xxx.x.x.                                                        [100%]\n10 passed, 7 xfailed in 0.14s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\subject_string.py",
+      "tests": {
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_2": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_3": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_6": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_8": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_9": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_10": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_11": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_12": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_13": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_15": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_16": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "..xx.....xxx.x.x.                                                        [100%]\n10 passed, 7 xfailed in 0.13s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\subject_string.py",
+      "tests": {
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_2": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_3": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_6": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_8": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_9": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_10": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_11": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_12": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_13": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_15": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_16": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "..xx.....xxx.x.x.                                                        [100%]\n10 passed, 7 xfailed in 0.14s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\subject_string.py",
+      "tests": {
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_0": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_1": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_2": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_3": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_4": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_5": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_6": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_7": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_8": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_9": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_10": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_11": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_12": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_13": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_14": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_15": {
+          "setup": "passed",
+          "call": "xfailed",
+          "teardown": "passed"
+        },
+        "generated/full-pynguin/varying_5/test_subject_string.py::test_16": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "..xx.....xxx.x.x.                                                        [100%]\n10 passed, 7 xfailed in 0.13s\n"
+    }
+  ],
+  "stable_pass_ids": [
+    "generated/full-pynguin/varying_5/test_subject_string.py::test_0",
+    "generated/full-pynguin/varying_5/test_subject_string.py::test_1",
+    "generated/full-pynguin/varying_5/test_subject_string.py::test_12",
+    "generated/full-pynguin/varying_5/test_subject_string.py::test_14",
+    "generated/full-pynguin/varying_5/test_subject_string.py::test_16",
+    "generated/full-pynguin/varying_5/test_subject_string.py::test_4",
+    "generated/full-pynguin/varying_5/test_subject_string.py::test_5",
+    "generated/full-pynguin/varying_5/test_subject_string.py::test_6",
+    "generated/full-pynguin/varying_5/test_subject_string.py::test_7",
+    "generated/full-pynguin/varying_5/test_subject_string.py::test_8"
+  ],
+  "varying_outcome_ids": [],
+  "coverage": {
+    "covered_lines": 80,
+    "num_statements": 150,
+    "percent_covered": 44.907407407407405,
+    "percent_covered_display": "45",
+    "missing_lines": 70,
+    "excluded_lines": 0,
+    "percent_statements_covered": 53.333333333333336,
+    "percent_statements_covered_display": "53",
+    "num_branches": 66,
+    "num_partial_branches": 11,
+    "covered_branches": 17,
+    "missing_branches": 49,
+    "percent_branches_covered": 25.757575757575758,
+    "percent_branches_covered_display": "26"
+  },
+  "faults": {
+    "fault_01": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\faults\\fault_01\\subject_string.py",
+        "tests": {
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_1": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_12": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_14": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_16": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_4": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_5": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_6": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_8": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "..........                                                               [100%]\n10 passed in 0.05s\n"
+      }
+    },
+    "fault_02": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\faults\\fault_02\\subject_string.py",
+        "tests": {
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_1": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_12": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_14": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_16": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_4": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_5": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_6": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_8": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "..........                                                               [100%]\n10 passed in 0.04s\n"
+      }
+    },
+    "fault_03": {
+      "status": "undetected",
+      "failing_test_ids": [],
+      "run": {
+        "exit_code": 0,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\string\\faults\\fault_03\\subject_string.py",
+        "tests": {
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_0": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_1": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_12": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_14": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_16": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_4": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_5": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_6": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_7": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "generated/full-pynguin/varying_5/test_subject_string.py::test_8": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "..........                                                               [100%]\n10 passed in 0.04s\n"
+      }
+    }
+  }
+}

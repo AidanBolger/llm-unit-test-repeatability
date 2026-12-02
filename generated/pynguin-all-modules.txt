@@ -1,0 +1,211 @@
+Pynguin full study - 100/100 suites evaluated
+Fixed: 50/50 suites evaluated
+  Mean per-suite statement coverage: 68.8%
+  Mean per-suite branch coverage: 50.0%
+  Suites detecting any fault: 10/50 with all three results
+Varying: 50/50 suites evaluated
+  Mean per-suite statement coverage: 63.7%
+  Mean per-suite branch coverage: 44.8%
+  Suites detecting any fault: 5/48 with all three results
+
+Pynguin results for colorsys
+
+FIXED SEEDS
+fixed_1 | seed 42 | stable passes 9/11 | varying outcomes 0 | statements 68/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_2 | seed 42 | stable passes 9/11 | varying outcomes 0 | statements 68/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_3 | seed 42 | stable passes 9/11 | varying outcomes 0 | statements 68/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_4 | seed 42 | stable passes 9/11 | varying outcomes 0 | statements 68/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_5 | seed 42 | stable passes 9/11 | varying outcomes 0 | statements 68/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_6 | seed 42 | stable passes 9/11 | varying outcomes 0 | statements 68/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_7 | seed 42 | stable passes 9/11 | varying outcomes 0 | statements 68/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_8 | seed 42 | stable passes 9/11 | varying outcomes 0 | statements 68/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_9 | seed 42 | stable passes 9/11 | varying outcomes 0 | statements 68/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_10 | seed 42 | stable passes 9/11 | varying outcomes 0 | statements 68/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 1
+Statement coverage: mean 66.0%, SD 0.0 percentage points, range 66.0-66.0%
+Branch coverage: mean 58.0%, SD 0.0 percentage points, range 58.0-58.0%
+fault_01: detected by 0/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved
+
+VARYING SEEDS
+varying_1 | seed 201 | stable passes 8/9 | varying outcomes 0 | statements 68/103 | branches 22/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_2 | seed 202 | stable passes 4/6 | varying outcomes 0 | statements 35/103 | branches 12/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_3 | seed 203 | stable passes 4/12 | varying outcomes 0 | statements 29/103 | branches 11/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_4 | seed 204 | stable passes 5/8 | varying outcomes 0 | statements 43/103 | branches 13/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_5 | seed 205 | stable passes 4/7 | varying outcomes 0 | statements 27/103 | branches 4/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_6 | seed 206 | stable passes 6/9 | varying outcomes 0 | statements 47/103 | branches 12/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_7 | seed 207 | stable passes 5/7 | varying outcomes 0 | statements 43/103 | branches 11/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_8 | seed 208 | stable passes 8/10 | varying outcomes 0 | statements 56/103 | branches 28/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_9 | seed 209 | stable passes 4/10 | varying outcomes 0 | statements 42/103 | branches 14/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_10 | seed 210 | stable passes 10/15 | varying outcomes 0 | statements 78/103 | branches 29/50 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 45.4%, SD 15.9 percentage points, range 26.2-75.7%
+Branch coverage: mean 31.2%, SD 16.1 percentage points, range 8.0-58.0%
+fault_01: detected by 0/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved
+
+Pynguin results for fnmatch
+
+FIXED SEEDS
+fixed_1 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_2 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_3 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_4 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_5 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_6 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_7 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_8 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_9 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_10 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 1
+Statement coverage: mean 76.5%, SD 0.0 percentage points, range 76.5-76.5%
+Branch coverage: mean 62.1%, SD 0.0 percentage points, range 62.1-62.1%
+fault_01: detected by 0/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved
+
+VARYING SEEDS
+varying_1 | seed 201 | stable passes 10/12 | varying outcomes 0 | statements 91/119 | branches 38/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_2 | seed 202 | stable passes 7/9 | varying outcomes 0 | statements 78/119 | branches 29/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_3 | seed 203 | stable passes 9/11 | varying outcomes 0 | statements 81/119 | branches 30/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_4 | seed 204 | stable passes 8/11 | varying outcomes 0 | statements 66/119 | branches 22/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_5 | seed 205 | stable passes 8/11 | varying outcomes 0 | statements 85/119 | branches 35/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_6 | seed 206 | stable passes 9/10 | varying outcomes 0 | statements 81/119 | branches 30/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_7 | seed 207 | stable passes 9/13 | varying outcomes 0 | statements 73/119 | branches 28/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_8 | seed 208 | stable passes 10/10 | varying outcomes 0 | statements 91/119 | branches 37/58 | fault_01=detected, fault_02=undetected, fault_03=undetected
+varying_9 | seed 209 | stable passes 7/10 | varying outcomes 0 | statements 73/119 | branches 28/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_10 | seed 210 | stable passes 6/10 | varying outcomes 0 | statements 85/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 67.6%, SD 6.8 percentage points, range 55.5-76.5%
+Branch coverage: mean 54.0%, SD 8.7 percentage points, range 37.9-65.5%
+fault_01: detected by 1/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved
+
+Pynguin results for textwrap
+
+FIXED SEEDS
+fixed_1 | seed 42 | stable passes 7/16 | varying outcomes 0 | statements 115/163 | branches 37/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+fixed_2 | seed 42 | stable passes 7/16 | varying outcomes 0 | statements 115/163 | branches 37/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+fixed_3 | seed 42 | stable passes 7/16 | varying outcomes 0 | statements 115/163 | branches 37/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+fixed_4 | seed 42 | stable passes 7/16 | varying outcomes 0 | statements 115/163 | branches 37/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+fixed_5 | seed 42 | stable passes 7/16 | varying outcomes 0 | statements 115/163 | branches 37/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+fixed_6 | seed 42 | stable passes 7/16 | varying outcomes 0 | statements 115/163 | branches 37/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+fixed_7 | seed 42 | stable passes 7/16 | varying outcomes 0 | statements 115/163 | branches 37/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+fixed_8 | seed 42 | stable passes 7/16 | varying outcomes 0 | statements 115/163 | branches 37/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+fixed_9 | seed 42 | stable passes 7/16 | varying outcomes 0 | statements 115/163 | branches 37/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+fixed_10 | seed 42 | stable passes 7/16 | varying outcomes 0 | statements 115/163 | branches 37/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 1
+Statement coverage: mean 70.6%, SD 0.0 percentage points, range 70.6-70.6%
+Branch coverage: mean 47.4%, SD 0.0 percentage points, range 47.4-47.4%
+fault_01: detected by 10/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved
+
+VARYING SEEDS
+varying_1 | seed 201 | stable passes 8/15 | varying outcomes 0 | statements 114/163 | branches 39/78 | fault_01=undetected, fault_02=detected, fault_03=undetected
+varying_2 | seed 202 | stable passes 5/15 | varying outcomes 0 | statements 112/163 | branches 35/78 | fault_01=detected, fault_02=detected, fault_03=undetected
+varying_3 | seed 203 | stable passes 7/18 | varying outcomes 0 | statements 113/163 | branches 34/78 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_4 | seed 204 | stable passes 4/13 | varying outcomes 0 | statements 112/163 | branches 35/78 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_5 | seed 205 | stable passes 8/17 | varying outcomes 0 | statements 117/163 | branches 39/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+varying_6 | seed 206 | stable passes 11/16 | varying outcomes 0 | statements 132/163 | branches 48/78 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_7 | seed 207 | stable passes 7/13 | varying outcomes 0 | statements 103/163 | branches 28/78 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_8 | seed 208 | stable passes 8/16 | varying outcomes 0 | statements 115/163 | branches 38/78 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_9 | seed 209 | stable passes 10/18 | varying outcomes 0 | statements 114/163 | branches 38/78 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_10 | seed 210 | stable passes 14/21 | varying outcomes 0 | statements 136/163 | branches 48/78 | fault_01=detected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 71.7%, SD 6.0 percentage points, range 63.2-83.4%
+Branch coverage: mean 49.0%, SD 7.8 percentage points, range 35.9-61.5%
+fault_01: detected by 3/10 suites with a detection result, 0 unresolved
+fault_02: detected by 2/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved
+
+Pynguin results for graphlib
+
+FIXED SEEDS
+fixed_1 | seed 42 | stable passes 13/18 | varying outcomes 0 | statements 81/110 | branches 25/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_2 | seed 42 | stable passes 13/18 | varying outcomes 0 | statements 81/110 | branches 25/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_3 | seed 42 | stable passes 13/18 | varying outcomes 0 | statements 81/110 | branches 25/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_4 | seed 42 | stable passes 13/18 | varying outcomes 0 | statements 81/110 | branches 25/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_5 | seed 42 | stable passes 13/18 | varying outcomes 0 | statements 81/110 | branches 25/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_6 | seed 42 | stable passes 13/18 | varying outcomes 0 | statements 81/110 | branches 25/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_7 | seed 42 | stable passes 13/18 | varying outcomes 0 | statements 81/110 | branches 25/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_8 | seed 42 | stable passes 13/18 | varying outcomes 0 | statements 81/110 | branches 25/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_9 | seed 42 | stable passes 13/18 | varying outcomes 0 | statements 81/110 | branches 25/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_10 | seed 42 | stable passes 13/18 | varying outcomes 0 | statements 81/110 | branches 25/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 1
+Statement coverage: mean 73.6%, SD 0.0 percentage points, range 73.6-73.6%
+Branch coverage: mean 52.1%, SD 0.0 percentage points, range 52.1-52.1%
+fault_01: detected by 0/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved
+
+VARYING SEEDS
+varying_1 | seed 201 | stable passes 17/20 | varying outcomes 0 | statements 95/110 | branches 35/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_2 | seed 202 | stable passes 13/17 | varying outcomes 0 | statements 84/110 | branches 24/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_3 | seed 203 | stable passes 11/15 | varying outcomes 0 | statements 88/110 | branches 29/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_4 | seed 204 | stable passes 16/21 | varying outcomes 0 | statements 87/110 | branches 28/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_5 | seed 205 | stable passes 13/17 | varying outcomes 0 | statements 87/110 | branches 29/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_6 | seed 206 | stable passes 15/19 | varying outcomes 0 | statements 84/110 | branches 26/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_7 | seed 207 | stable passes 17/17 | varying outcomes 0 | statements 104/110 | branches 42/48 | fault_01=undetected, fault_02=undetected, fault_03=evaluation error
+varying_8 | seed 208 | stable passes 20/23 | varying outcomes 0 | statements 103/110 | branches 41/48 | fault_01=undetected, fault_02=undetected, fault_03=evaluation error
+varying_9 | seed 209 | stable passes 13/14 | varying outcomes 0 | statements 89/110 | branches 31/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_10 | seed 210 | stable passes 13/17 | varying outcomes 0 | statements 84/110 | branches 26/48 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 82.3%, SD 6.9 percentage points, range 76.4-94.5%
+Branch coverage: mean 64.8%, SD 13.0 percentage points, range 50.0-87.5%
+fault_01: detected by 0/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/8 suites with a detection result, 2 unresolved
+
+Pynguin results for string
+
+FIXED SEEDS
+fixed_1 | seed 42 | stable passes 12/22 | varying outcomes 0 | statements 86/150 | branches 20/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_2 | seed 42 | stable passes 12/22 | varying outcomes 0 | statements 86/150 | branches 20/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_3 | seed 42 | stable passes 12/22 | varying outcomes 0 | statements 86/150 | branches 20/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_4 | seed 42 | stable passes 12/22 | varying outcomes 0 | statements 86/150 | branches 20/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_5 | seed 42 | stable passes 12/22 | varying outcomes 0 | statements 86/150 | branches 20/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_6 | seed 42 | stable passes 12/22 | varying outcomes 0 | statements 86/150 | branches 20/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_7 | seed 42 | stable passes 12/22 | varying outcomes 0 | statements 86/150 | branches 20/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_8 | seed 42 | stable passes 12/22 | varying outcomes 0 | statements 86/150 | branches 20/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_9 | seed 42 | stable passes 12/22 | varying outcomes 0 | statements 86/150 | branches 20/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_10 | seed 42 | stable passes 12/22 | varying outcomes 0 | statements 86/150 | branches 20/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 1
+Statement coverage: mean 57.3%, SD 0.0 percentage points, range 57.3-57.3%
+Branch coverage: mean 30.3%, SD 0.0 percentage points, range 30.3-30.3%
+fault_01: detected by 0/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved
+
+VARYING SEEDS
+varying_1 | seed 201 | stable passes 10/19 | varying outcomes 0 | statements 88/150 | branches 22/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_2 | seed 202 | stable passes 8/17 | varying outcomes 0 | statements 78/150 | branches 18/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_3 | seed 203 | stable passes 10/19 | varying outcomes 0 | statements 85/150 | branches 23/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_4 | seed 204 | stable passes 7/19 | varying outcomes 0 | statements 69/150 | branches 12/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_5 | seed 205 | stable passes 10/17 | varying outcomes 0 | statements 80/150 | branches 17/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_6 | seed 206 | stable passes 8/17 | varying outcomes 0 | statements 75/150 | branches 15/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_7 | seed 207 | stable passes 11/19 | varying outcomes 0 | statements 79/150 | branches 17/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_8 | seed 208 | stable passes 12/18 | varying outcomes 0 | statements 81/150 | branches 19/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_9 | seed 209 | stable passes 7/19 | varying outcomes 0 | statements 64/150 | branches 10/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_10 | seed 210 | stable passes 8/17 | varying outcomes 0 | statements 75/150 | branches 14/66 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 51.6%, SD 4.7 percentage points, range 42.7-58.7%
+Branch coverage: mean 25.3%, SD 6.2 percentage points, range 15.2-34.8%
+fault_01: detected by 0/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved
+
+

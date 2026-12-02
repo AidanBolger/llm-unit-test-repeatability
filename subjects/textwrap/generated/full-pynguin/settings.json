@@ -1,0 +1,67 @@
+{
+  "subject": {
+    "module": "textwrap",
+    "source_path": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\textwrap.py",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "original_sha256": "c745a9c2814affd959c709b4f91e05252f229d9ecd3088156fcb5580ddc298df",
+    "faults": {
+      "fault_01": {
+        "function": "_handle_long_word",
+        "before": "end = space_left",
+        "after": "end = space_left + 1",
+        "sha256": "47598402e7974f35e3e4bb4669f82b7fc0091b94ff32efc8b3266e87a64c8706"
+      },
+      "fault_02": {
+        "function": "dedent",
+        "before": "elif margin.startswith(indent):",
+        "after": "elif margin.startswith(indent) and False:",
+        "sha256": "aea04f82007ad6a69b944e9fc5c8fc6acd7949f0e2e97f786c41df39c9a78ea0"
+      },
+      "fault_03": {
+        "function": "indent",
+        "before": "predicate = lambda s: not s.isspace()",
+        "after": "predicate = lambda s: True",
+        "sha256": "0a963286893cf373aa7f7b7caf627cd2b0ce172eeced5eb183e3c4ba9473b5ec"
+      }
+    }
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "packages": [
+    "black==25.12.0",
+    "bytecode==0.17.0",
+    "click==8.5.1",
+    "colorama==0.4.6",
+    "coverage==7.18.0",
+    "dill==0.4.1",
+    "docstring_parser==0.18.0",
+    "iniconfig==2.3.1",
+    "Jinja2==3.1.6",
+    "libcst==1.9.0",
+    "markdown-it-py==4.3.0",
+    "MarkupSafe==3.0.4",
+    "mdurl==0.1.2",
+    "multiprocess==0.70.19",
+    "mypy_extensions==1.2.0",
+    "networkx==3.7",
+    "packaging==26.4",
+    "pathspec==1.1.1",
+    "platformdirs==4.14.9",
+    "pluggy==1.7.0",
+    "psutil==7.2.2",
+    "Pygments==2.21.0",
+    "pynguin==0.48.0",
+    "pytest==8.4.2",
+    "pytokens==0.4.1",
+    "PyYAML-ft==8.0.0",
+    "rich==14.3.4",
+    "rstr==3.2.2",
+    "setuptools==80.10.2",
+    "simple-parsing==0.1.9",
+    "toml==0.10.2",
+    "typeshed_client==2.15.0",
+    "typing_extensions==4.16.0"
+  ],
+  "evaluator_sha256": "b0e86516fe9c091c34f570e71dc7e448601d2e229015617bb0db221b003405f7",
+  "maximum_iterations": 100,
+  "python_hash_seed": 0
+}

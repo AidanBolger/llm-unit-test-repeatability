@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\ad8\OneDrive\Desktop\Testing research project\colorsys-pilot\subjects\fnmatch\evaluate_suite.py", line 200, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\ad8\OneDrive\Desktop\Testing research project\colorsys-pilot\subjects\fnmatch\evaluate_suite.py", line 125, in main
+    raise RuntimeError(f"Original suite could not be evaluated:\n{run['pytest_output']}")
+RuntimeError: Original suite could not be evaluated:
+
+=================================== ERRORS ====================================
+__ ERROR collecting generated/smoke-pynguin/fixed_1/test_subject_fnmatch.py ___
+..\\..\\.venv\\Lib\\site-packages\\_pytest\\python.py:498: in importtestmodule\n    mod = import_path(\n..\\..\\.venv\\Lib\\site-packages\\_pytest\\pathlib.py:587: in import_path\n    importlib.import_module(module_name)\nC:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\importlib\\__init__.py:88: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n<frozen importlib._bootstrap>:1395: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1360: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:935: in _load_unlocked\n    ???\n..\\..\\.venv\\Lib\\site-packages\\_pytest\\assertion\\rewrite.py:177: in exec_module\n    source_stat, co = _rewrite_test(fn, self.config)\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n..\\..\\.venv\\Lib\\site-packages\\_pytest\\assertion\\rewrite.py:357: in _rewrite_test\n    tree = ast.parse(source, filename=strfn)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\ast.py:50: in parse\n    return compile(source, filename, mode, flags,\nE     File "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\generated\\smoke-pynguin\\fixed_1\\test_subject_fnmatch.py", line 11\nE       var_5 = subject_fnmatch_.translate(pat="\ufffd@\ufffd@@\\x97")\nE                                              ^^^^^^^\nE   SyntaxError: (unicode error) 'utf-8' codec can't decode byte 0xda in position 0: unexpected end of data
+=========================== short test summary info ===========================
+ERROR generated/smoke-pynguin/fixed_1/test_subject_fnmatch.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.19s
+

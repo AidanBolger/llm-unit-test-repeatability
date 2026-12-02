@@ -1,0 +1,223 @@
+{
+  "suite": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\test_fault_controls.py",
+  "original_runs": [
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\subject_fnmatch.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\subject_fnmatch.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\subject_fnmatch.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\subject_fnmatch.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\subject_fnmatch.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    }
+  ],
+  "stable_pass_ids": [
+    "test_fault_controls.py::test_fault_01",
+    "test_fault_controls.py::test_fault_02",
+    "test_fault_controls.py::test_fault_03"
+  ],
+  "varying_outcome_ids": [],
+  "coverage": {
+    "covered_lines": 85,
+    "num_statements": 119,
+    "percent_covered": 66.66666666666667,
+    "percent_covered_display": "67",
+    "missing_lines": 34,
+    "excluded_lines": 0,
+    "percent_statements_covered": 71.42857142857143,
+    "percent_statements_covered_display": "71",
+    "num_branches": 58,
+    "num_partial_branches": 13,
+    "covered_branches": 33,
+    "missing_branches": 25,
+    "percent_branches_covered": 56.89655172413793,
+    "percent_branches_covered_display": "57"
+  },
+  "faults": {
+    "fault_01": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_01"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\faults\\fault_01\\subject_fnmatch.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "F..                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_01 ________________________________\n\n    def test_fault_01():\n>       assert subject.fnmatchcase('a.txt', '[ab].txt')\nE       AssertionError: assert False\nE        +  where False = <function fnmatchcase at 0x00000213955F0900>('a.txt', '[ab].txt')\nE        +    where <function fnmatchcase at 0x00000213955F0900> = subject.fnmatchcase\n\ntest_fault_controls.py:6: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_01 - AssertionError: assert False\n1 failed, 2 passed in 0.07s\n"
+      }
+    },
+    "fault_02": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_02"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\faults\\fault_02\\subject_fnmatch.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": ".F.                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_02 ________________________________\n\n    def test_fault_02():\n>       assert subject.fnmatch('abc', 'a?c')\nE       AssertionError: assert False\nE        +  where False = <function fnmatch at 0x0000016DD8897600>('abc', 'a?c')\nE        +    where <function fnmatch at 0x0000016DD8897600> = subject.fnmatch\n\ntest_fault_controls.py:10: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_02 - AssertionError: assert False\n1 failed, 2 passed in 0.07s\n"
+      }
+    },
+    "fault_03": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_03"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\fnmatch\\faults\\fault_03\\subject_fnmatch.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "..F                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_03 ________________________________\n\n    def test_fault_03():\n>       assert subject.filter(['a.txt', 'b.txt', 'c.py'], '*.txt') == ['a.txt', 'b.txt']\nE       AssertionError: assert ['a.txt'] == ['a.txt', 'b.txt']\nE         \nE         Right contains one more item: 'b.txt'\nE         Use -v to get more diff\n\ntest_fault_controls.py:14: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_03 - AssertionError: assert ['a.txt...\n1 failed, 2 passed in 0.07s\n"
+      }
+    }
+  }
+}

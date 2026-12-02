@@ -1,0 +1,8 @@
+Consistently passing tests: 8/15
+Tests with varying outcomes: 0
+Statements: 114/163
+Branches: 39/78
+fault_01: undetected
+fault_02: detected
+fault_03: undetected
+Saved C:\Users\ad8\OneDrive\Desktop\Testing research project\colorsys-pilot\subjects\textwrap\generated\full-pynguin\varying_1\evaluation.json

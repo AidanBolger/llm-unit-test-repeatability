@@ -1,0 +1,223 @@
+{
+  "suite": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\test_fault_controls.py",
+  "original_runs": [
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\subject_textwrap.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\subject_textwrap.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\subject_textwrap.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\subject_textwrap.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\subject_textwrap.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    }
+  ],
+  "stable_pass_ids": [
+    "test_fault_controls.py::test_fault_01",
+    "test_fault_controls.py::test_fault_02",
+    "test_fault_controls.py::test_fault_03"
+  ],
+  "varying_outcome_ids": [],
+  "coverage": {
+    "covered_lines": 116,
+    "num_statements": 163,
+    "percent_covered": 63.48547717842324,
+    "percent_covered_display": "63",
+    "missing_lines": 47,
+    "excluded_lines": 0,
+    "percent_statements_covered": 71.16564417177914,
+    "percent_statements_covered_display": "71",
+    "num_branches": 78,
+    "num_partial_branches": 19,
+    "covered_branches": 37,
+    "missing_branches": 41,
+    "percent_branches_covered": 47.43589743589744,
+    "percent_branches_covered_display": "47"
+  },
+  "faults": {
+    "fault_01": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_01"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\faults\\fault_01\\subject_textwrap.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "F..                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_01 ________________________________\n\n    def test_fault_01():\n>       assert subject.wrap('abcdef', width=3) == ['abc', 'def']\nE       AssertionError: assert ['abcd', 'ef'] == ['abc', 'def']\nE         \nE         At index 0 diff: 'abcd' != 'abc'\nE         Use -v to get more diff\n\ntest_fault_controls.py:6: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_01 - AssertionError: assert ['abcd'...\n1 failed, 2 passed in 0.07s\n"
+      }
+    },
+    "fault_02": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_02"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\faults\\fault_02\\subject_textwrap.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": ".F.                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_02 ________________________________\n\n    def test_fault_02():\n>       assert subject.dedent('    a\\n  b') == '  a\\nb'\nE       AssertionError: assert 'a\\n  b' == '  a\\nb'\nE         \nE         -   a\nE         - b\nE         + a\nE         +   b\n\ntest_fault_controls.py:10: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_02 - AssertionError: assert 'a\\n  b...\n1 failed, 2 passed in 0.07s\n"
+      }
+    },
+    "fault_03": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_03"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\textwrap\\faults\\fault_03\\subject_textwrap.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "..F                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_03 ________________________________\n\n    def test_fault_03():\n>       assert subject.indent('a\\n  \\nb\\n', '> ') == '> a\\n  \\n> b\\n'\nE       AssertionError: assert '> a\\n>   \\n> b\\n' == '> a\\n  \\n> b\\n'\nE         \nE           > a\nE         -   \nE         + >   \nE         ? ++\nE           > b\n\ntest_fault_controls.py:14: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_03 - AssertionError: assert '> a\\n>...\n1 failed, 2 passed in 0.07s\n"
+      }
+    }
+  }
+}

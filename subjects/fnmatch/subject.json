@@ -1,0 +1,26 @@
+{
+  "module": "fnmatch",
+  "source_path": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\fnmatch.py",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "original_sha256": "f6bffb8506a5789658def5818c0e657003a4a39f5035d73662d439695acce42a",
+  "faults": {
+    "fault_01": {
+      "function": "fnmatchcase",
+      "before": "return match(name) is not None",
+      "after": "return match(name) is not None and \"[\" not in pat",
+      "sha256": "5837a3eb360929403aaca750b7d466b7d88adf38b0de5fe184eb463fec40a843"
+    },
+    "fault_02": {
+      "function": "fnmatch",
+      "before": "return fnmatchcase(name, pat)",
+      "after": "return fnmatchcase(pat, name)",
+      "sha256": "58ae303a0f49dd0278618aa32bb917217254c16dfbf060c191d85008a088b9d0"
+    },
+    "fault_03": {
+      "function": "filter",
+      "before": "return result",
+      "after": "return result[:1]",
+      "sha256": "dfc3c96167a255fda83314a742fb5f39aaab5340d584581b16cf3958ecc2614a"
+    }
+  }
+}

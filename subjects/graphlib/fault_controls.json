@@ -1,0 +1,223 @@
+{
+  "suite": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\test_fault_controls.py",
+  "original_runs": [
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\subject_graphlib.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\subject_graphlib.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\subject_graphlib.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\subject_graphlib.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    },
+    {
+      "exit_code": 0,
+      "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\subject_graphlib.py",
+      "tests": {
+        "test_fault_controls.py::test_fault_01": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_02": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        },
+        "test_fault_controls.py::test_fault_03": {
+          "setup": "passed",
+          "call": "passed",
+          "teardown": "passed"
+        }
+      },
+      "pytest_output": "...                                                                      [100%]\n3 passed in 0.01s\n"
+    }
+  ],
+  "stable_pass_ids": [
+    "test_fault_controls.py::test_fault_01",
+    "test_fault_controls.py::test_fault_02",
+    "test_fault_controls.py::test_fault_03"
+  ],
+  "varying_outcome_ids": [],
+  "coverage": {
+    "covered_lines": 90,
+    "num_statements": 110,
+    "percent_covered": 76.58227848101266,
+    "percent_covered_display": "77",
+    "missing_lines": 20,
+    "excluded_lines": 0,
+    "percent_statements_covered": 81.81818181818181,
+    "percent_statements_covered_display": "82",
+    "num_branches": 48,
+    "num_partial_branches": 9,
+    "covered_branches": 31,
+    "missing_branches": 17,
+    "percent_branches_covered": 64.58333333333333,
+    "percent_branches_covered_display": "65"
+  },
+  "faults": {
+    "fault_01": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_01"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\faults\\fault_01\\subject_graphlib.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "F..                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_01 ________________________________\n\n    def test_fault_01():\n>       with pytest.raises(subject.CycleError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE <class 'subject_graphlib.CycleError'>\n\ntest_fault_controls.py:6: Failed\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_01 - Failed: DID NOT RAISE <class '...\n1 failed, 2 passed in 0.07s\n"
+      }
+    },
+    "fault_02": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_02"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\faults\\fault_02\\subject_graphlib.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": ".F.                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_02 ________________________________\n\n    def test_fault_02():\n        graph = subject.TopologicalSorter({'b': ['a']})\n        graph.prepare()\n        assert graph.get_ready() == ('a',)\n        graph.done('a')\n>       assert graph.get_ready() == ('b',)\nE       AssertionError: assert () == ('b',)\nE         \nE         Right contains one more item: 'b'\nE         Use -v to get more diff\n\ntest_fault_controls.py:15: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_02 - AssertionError: assert () == (...\n1 failed, 2 passed in 0.07s\n"
+      }
+    },
+    "fault_03": {
+      "status": "detected",
+      "failing_test_ids": [
+        "test_fault_controls.py::test_fault_03"
+      ],
+      "run": {
+        "exit_code": 1,
+        "module": "C:\\Users\\ad8\\OneDrive\\Desktop\\Testing research project\\colorsys-pilot\\subjects\\graphlib\\faults\\fault_03\\subject_graphlib.py",
+        "tests": {
+          "test_fault_controls.py::test_fault_01": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_02": {
+            "setup": "passed",
+            "call": "passed",
+            "teardown": "passed"
+          },
+          "test_fault_controls.py::test_fault_03": {
+            "setup": "passed",
+            "call": "failed",
+            "teardown": "passed"
+          }
+        },
+        "pytest_output": "..F                                                                      [100%]\n================================== FAILURES ===================================\n________________________________ test_fault_03 ________________________________\n\n    def test_fault_03():\n        graph = subject.TopologicalSorter({'a': [], 'b': []})\n        graph.prepare()\n>       assert set(graph.get_ready()) == {'a', 'b'}\nE       AssertionError: assert {'a'} == {'a', 'b'}\nE         \nE         Extra items in the right set:\nE         'b'\nE         Use -v to get more diff\n\ntest_fault_controls.py:21: AssertionError\n=========================== short test summary info ===========================\nFAILED test_fault_controls.py::test_fault_03 - AssertionError: assert {'a'} =...\n1 failed, 2 passed in 0.07s\n"
+      }
+    }
+  }
+}

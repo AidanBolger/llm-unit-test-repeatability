@@ -1,0 +1,96 @@
+AI-generated tests - 50/50 suites evaluated
+
+AI-generated test results for colorsys
+
+CHATGPT_DEFAULT
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 99.6%, SD 1.2 pp, range 96.1-100.0%
+Branch coverage: mean 97.2%, SD 2.5 pp, range 90.0-98.0%
+Suites detecting any fault: 10/10 with all three results
+colorsys_01.py | stable passes 108/112 | varying outcomes 0 | statements 103/103 | branches 49/50 | fault_01=detected, fault_02=detected, fault_03=detected
+colorsys_02.py | stable passes 146/152 | varying outcomes 0 | statements 103/103 | branches 49/50 | fault_01=detected, fault_02=detected, fault_03=detected
+colorsys_03.py | stable passes 95/101 | varying outcomes 0 | statements 103/103 | branches 49/50 | fault_01=detected, fault_02=detected, fault_03=detected
+colorsys_04.py | stable passes 82/85 | varying outcomes 0 | statements 103/103 | branches 49/50 | fault_01=detected, fault_02=detected, fault_03=detected
+colorsys_05.py | stable passes 108/112 | varying outcomes 0 | statements 103/103 | branches 49/50 | fault_01=detected, fault_02=detected, fault_03=detected
+colorsys_06.py | stable passes 155/160 | varying outcomes 0 | statements 103/103 | branches 49/50 | fault_01=detected, fault_02=detected, fault_03=detected
+colorsys_07.py | stable passes 70/72 | varying outcomes 0 | statements 103/103 | branches 49/50 | fault_01=detected, fault_02=detected, fault_03=detected
+colorsys_08.py | stable passes 121/123 | varying outcomes 0 | statements 99/103 | branches 45/50 | fault_01=detected, fault_02=detected, fault_03=undetected
+colorsys_09.py | stable passes 45/52 | varying outcomes 0 | statements 103/103 | branches 49/50 | fault_01=detected, fault_02=detected, fault_03=detected
+colorsys_10.py | stable passes 97/100 | varying outcomes 0 | statements 103/103 | branches 49/50 | fault_01=detected, fault_02=detected, fault_03=detected
+
+AI-generated test results for fnmatch
+
+CHATGPT_DEFAULT
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 93.0%, SD 1.1 pp, range 92.4-95.8%
+Branch coverage: mean 83.6%, SD 1.7 pp, range 82.8-87.9%
+Suites detecting any fault: 10/10 with all three results
+fnmatch_01.py | stable passes 55/56 | varying outcomes 0 | statements 110/119 | branches 48/58 | fault_01=detected, fault_02=detected, fault_03=detected
+fnmatch_02.py | stable passes 56/57 | varying outcomes 0 | statements 110/119 | branches 48/58 | fault_01=detected, fault_02=detected, fault_03=detected
+fnmatch_03.py | stable passes 48/49 | varying outcomes 0 | statements 110/119 | branches 48/58 | fault_01=detected, fault_02=detected, fault_03=detected
+fnmatch_04.py | stable passes 97/105 | varying outcomes 0 | statements 111/119 | branches 49/58 | fault_01=detected, fault_02=detected, fault_03=detected
+fnmatch_05.py | stable passes 96/101 | varying outcomes 0 | statements 111/119 | branches 49/58 | fault_01=detected, fault_02=detected, fault_03=detected
+fnmatch_06.py | stable passes 42/48 | varying outcomes 0 | statements 111/119 | branches 48/58 | fault_01=detected, fault_02=detected, fault_03=detected
+fnmatch_07.py | stable passes 105/109 | varying outcomes 0 | statements 110/119 | branches 48/58 | fault_01=detected, fault_02=detected, fault_03=detected
+fnmatch_08.py | stable passes 45/48 | varying outcomes 0 | statements 110/119 | branches 48/58 | fault_01=detected, fault_02=detected, fault_03=detected
+fnmatch_09.py | stable passes 63/67 | varying outcomes 0 | statements 114/119 | branches 51/58 | fault_01=detected, fault_02=detected, fault_03=detected
+fnmatch_10.py | stable passes 56/57 | varying outcomes 0 | statements 110/119 | branches 48/58 | fault_01=detected, fault_02=detected, fault_03=detected
+
+AI-generated test results for textwrap
+
+CHATGPT_DEFAULT
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 94.0%, SD 0.8 pp, range 92.6-95.1%
+Branch coverage: mean 85.1%, SD 1.7 pp, range 82.1-88.5%
+Suites detecting any fault: 10/10 with all three results
+textwrap_01.py | stable passes 62/69 | varying outcomes 0 | statements 153/163 | branches 66/78 | fault_01=detected, fault_02=detected, fault_03=detected
+textwrap_02.py | stable passes 51/58 | varying outcomes 0 | statements 154/163 | branches 67/78 | fault_01=detected, fault_02=detected, fault_03=detected
+textwrap_03.py | stable passes 64/70 | varying outcomes 0 | statements 154/163 | branches 67/78 | fault_01=detected, fault_02=undetected, fault_03=detected
+textwrap_04.py | stable passes 57/63 | varying outcomes 0 | statements 154/163 | branches 67/78 | fault_01=detected, fault_02=undetected, fault_03=detected
+textwrap_05.py | stable passes 57/65 | varying outcomes 0 | statements 154/163 | branches 66/78 | fault_01=detected, fault_02=undetected, fault_03=detected
+textwrap_06.py | stable passes 61/66 | varying outcomes 0 | statements 152/163 | branches 65/78 | fault_01=detected, fault_02=undetected, fault_03=detected
+textwrap_07.py | stable passes 59/66 | varying outcomes 0 | statements 155/163 | branches 69/78 | fault_01=detected, fault_02=undetected, fault_03=detected
+textwrap_08.py | stable passes 61/72 | varying outcomes 0 | statements 152/163 | branches 66/78 | fault_01=detected, fault_02=detected, fault_03=detected
+textwrap_09.py | stable passes 55/63 | varying outcomes 0 | statements 151/163 | branches 64/78 | fault_01=detected, fault_02=detected, fault_03=detected
+textwrap_10.py | stable passes 60/64 | varying outcomes 0 | statements 154/163 | branches 67/78 | fault_01=detected, fault_02=detected, fault_03=detected
+
+AI-generated test results for graphlib
+
+CHATGPT_DEFAULT
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 99.1%, SD 0.0 pp, range 99.1-99.1%
+Branch coverage: mean 97.9%, SD 0.0 pp, range 97.9-97.9%
+Suites detecting any fault: 0/0 with all three results
+graphlib_01.py | stable passes 50/55 | varying outcomes 0 | statements 109/110 | branches 47/48 | fault_01=detected, fault_02=detected, fault_03=evaluation error
+graphlib_02.py | stable passes 50/51 | varying outcomes 0 | statements 109/110 | branches 47/48 | fault_01=detected, fault_02=detected, fault_03=evaluation error
+graphlib_03.py | stable passes 45/45 | varying outcomes 0 | statements 109/110 | branches 47/48 | fault_01=detected, fault_02=detected, fault_03=evaluation error
+graphlib_04.py | stable passes 51/51 | varying outcomes 0 | statements 109/110 | branches 47/48 | fault_01=detected, fault_02=detected, fault_03=evaluation error
+graphlib_05.py | stable passes 45/46 | varying outcomes 0 | statements 109/110 | branches 47/48 | fault_01=detected, fault_02=detected, fault_03=evaluation error
+graphlib_06.py | stable passes 55/57 | varying outcomes 0 | statements 109/110 | branches 47/48 | fault_01=detected, fault_02=detected, fault_03=evaluation error
+graphlib_07.py | stable passes 57/59 | varying outcomes 0 | statements 109/110 | branches 47/48 | fault_01=detected, fault_02=detected, fault_03=evaluation error
+graphlib_08.py | stable passes 41/44 | varying outcomes 0 | statements 109/110 | branches 47/48 | fault_01=detected, fault_02=detected, fault_03=evaluation error
+graphlib_09.py | stable passes 52/54 | varying outcomes 0 | statements 109/110 | branches 47/48 | fault_01=detected, fault_02=detected, fault_03=evaluation error
+graphlib_10.py | stable passes 48/49 | varying outcomes 0 | statements 109/110 | branches 47/48 | fault_01=detected, fault_02=detected, fault_03=evaluation error
+
+AI-generated test results for string
+
+CHATGPT_DEFAULT
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 94.3%, SD 0.6 pp, range 93.3-95.3%
+Branch coverage: mean 87.9%, SD 1.7 pp, range 84.8-90.9%
+Suites detecting any fault: 10/10 with all three results
+string_01.py | stable passes 93/94 | varying outcomes 0 | statements 140/150 | branches 58/66 | fault_01=detected, fault_02=detected, fault_03=undetected
+string_02.py | stable passes 125/126 | varying outcomes 0 | statements 143/150 | branches 60/66 | fault_01=detected, fault_02=detected, fault_03=detected
+string_03.py | stable passes 117/119 | varying outcomes 0 | statements 140/150 | branches 56/66 | fault_01=detected, fault_02=detected, fault_03=detected
+string_04.py | stable passes 109/109 | varying outcomes 0 | statements 141/150 | branches 57/66 | fault_01=detected, fault_02=detected, fault_03=detected
+string_05.py | stable passes 108/111 | varying outcomes 0 | statements 141/150 | branches 58/66 | fault_01=detected, fault_02=detected, fault_03=detected
+string_06.py | stable passes 103/107 | varying outcomes 0 | statements 142/150 | branches 58/66 | fault_01=detected, fault_02=detected, fault_03=detected
+string_07.py | stable passes 87/88 | varying outcomes 0 | statements 142/150 | branches 59/66 | fault_01=detected, fault_02=detected, fault_03=detected
+string_08.py | stable passes 98/99 | varying outcomes 0 | statements 142/150 | branches 58/66 | fault_01=detected, fault_02=detected, fault_03=detected
+string_09.py | stable passes 100/103 | varying outcomes 0 | statements 142/150 | branches 59/66 | fault_01=detected, fault_02=detected, fault_03=detected
+string_10.py | stable passes 95/95 | varying outcomes 0 | statements 141/150 | branches 57/66 | fault_01=detected, fault_02=detected, fault_03=detected

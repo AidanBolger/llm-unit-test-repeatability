@@ -1,0 +1,39 @@
+Pynguin results for fnmatch
+
+FIXED SEEDS
+fixed_1 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_2 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_3 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_4 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_5 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_6 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_7 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_8 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_9 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+fixed_10 | seed 42 | stable passes 10/11 | varying outcomes 0 | statements 91/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 1
+Statement coverage: mean 76.5%, SD 0.0 percentage points, range 76.5-76.5%
+Branch coverage: mean 62.1%, SD 0.0 percentage points, range 62.1-62.1%
+fault_01: detected by 0/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved
+
+VARYING SEEDS
+varying_1 | seed 201 | stable passes 10/12 | varying outcomes 0 | statements 91/119 | branches 38/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_2 | seed 202 | stable passes 7/9 | varying outcomes 0 | statements 78/119 | branches 29/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_3 | seed 203 | stable passes 9/11 | varying outcomes 0 | statements 81/119 | branches 30/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_4 | seed 204 | stable passes 8/11 | varying outcomes 0 | statements 66/119 | branches 22/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_5 | seed 205 | stable passes 8/11 | varying outcomes 0 | statements 85/119 | branches 35/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_6 | seed 206 | stable passes 9/10 | varying outcomes 0 | statements 81/119 | branches 30/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_7 | seed 207 | stable passes 9/13 | varying outcomes 0 | statements 73/119 | branches 28/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_8 | seed 208 | stable passes 10/10 | varying outcomes 0 | statements 91/119 | branches 37/58 | fault_01=detected, fault_02=undetected, fault_03=undetected
+varying_9 | seed 209 | stable passes 7/10 | varying outcomes 0 | statements 73/119 | branches 28/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+varying_10 | seed 210 | stable passes 6/10 | varying outcomes 0 | statements 85/119 | branches 36/58 | fault_01=undetected, fault_02=undetected, fault_03=undetected
+Evaluated suites: 10/10
+Unique suite hashes: 10
+Statement coverage: mean 67.6%, SD 6.8 percentage points, range 55.5-76.5%
+Branch coverage: mean 54.0%, SD 8.7 percentage points, range 37.9-65.5%
+fault_01: detected by 1/10 suites with a detection result, 0 unresolved
+fault_02: detected by 0/10 suites with a detection result, 0 unresolved
+fault_03: detected by 0/10 suites with a detection result, 0 unresolved

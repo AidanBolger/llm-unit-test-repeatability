@@ -1,0 +1,11 @@
+{
+  "condition": "varying",
+  "run": 10,
+  "seed": 210,
+  "maximum_iterations": 100,
+  "generation_exit_code": 0,
+  "generation_seconds": 58.65197310000076,
+  "suite_sha256": "fb075e1094fefb157a7e69cc070070a43bd5c7d93881606f18fd12a24a6f6436",
+  "evaluation_exit_code": 0,
+  "evaluation_seconds": 3.794606499999645
+}

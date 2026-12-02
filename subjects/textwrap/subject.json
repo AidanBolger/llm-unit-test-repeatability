@@ -1,0 +1,26 @@
+{
+  "module": "textwrap",
+  "source_path": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\textwrap.py",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "original_sha256": "c745a9c2814affd959c709b4f91e05252f229d9ecd3088156fcb5580ddc298df",
+  "faults": {
+    "fault_01": {
+      "function": "_handle_long_word",
+      "before": "end = space_left",
+      "after": "end = space_left + 1",
+      "sha256": "47598402e7974f35e3e4bb4669f82b7fc0091b94ff32efc8b3266e87a64c8706"
+    },
+    "fault_02": {
+      "function": "dedent",
+      "before": "elif margin.startswith(indent):",
+      "after": "elif margin.startswith(indent) and False:",
+      "sha256": "aea04f82007ad6a69b944e9fc5c8fc6acd7949f0e2e97f786c41df39c9a78ea0"
+    },
+    "fault_03": {
+      "function": "indent",
+      "before": "predicate = lambda s: not s.isspace()",
+      "after": "predicate = lambda s: True",
+      "sha256": "0a963286893cf373aa7f7b7caf627cd2b0ce172eeced5eb183e3c4ba9473b5ec"
+    }
+  }
+}

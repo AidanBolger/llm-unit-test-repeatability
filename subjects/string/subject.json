@@ -1,0 +1,26 @@
+{
+  "module": "string",
+  "source_path": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\string.py",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "original_sha256": "c5f415046d856b81bf227a605a410e7a9f250f477a8ba2418689159e2ef4d70b",
+  "faults": {
+    "fault_01": {
+      "function": "capwords",
+      "before": "(sep or ' ').join",
+      "after": "' '.join",
+      "sha256": "6d7196a67eabce72b227fff3ab1e60ec090e1eb3bc44396e1438451a9b96c525"
+    },
+    "fault_02": {
+      "function": "substitute",
+      "before": "_ChainMap(kws, mapping)",
+      "after": "_ChainMap(mapping, kws)",
+      "sha256": "4f32d1bd9ddddb8f653eb0f583e17a8e4197fa02edda96a94bab6f157387f1e9"
+    },
+    "fault_03": {
+      "function": "safe_substitute",
+      "before": "except KeyError:\n                    return mo.group()",
+      "after": "except KeyError:\n                    return ''",
+      "sha256": "f86b57df19b7d4d784651bb7e721b5f8552c0c44ff6d3de40d616adfe1c78d8e"
+    }
+  }
+}

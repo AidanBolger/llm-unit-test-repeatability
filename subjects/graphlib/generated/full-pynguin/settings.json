@@ -1,0 +1,67 @@
+{
+  "subject": {
+    "module": "graphlib",
+    "source_path": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\graphlib.py",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "original_sha256": "dc2b431ff5f185938d71c0435b1fa98a34a7c3d7207e1d3f610bc21d5785c0a4",
+    "faults": {
+      "fault_01": {
+        "function": "prepare",
+        "before": "if cycle:",
+        "after": "if False and cycle:",
+        "sha256": "12a472d2d9f223748ef1732a7e70e1d67290cf41d6215a8a9f77bd30d25d9e3f"
+      },
+      "fault_02": {
+        "function": "done",
+        "before": "if successor_info.npredecessors == 0:",
+        "after": "if successor_info.npredecessors == 1:",
+        "sha256": "48ffa9ed92967601b1d098ad31b812873ead8b1726fddb65edc1e735afc40e1a"
+      },
+      "fault_03": {
+        "function": "get_ready",
+        "before": "return result",
+        "after": "return result[:1]",
+        "sha256": "09d71c7a59b7cfc7dcb7c47afc331580090f18d107f1dec0521f40ba5bcde651"
+      }
+    }
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "packages": [
+    "black==25.12.0",
+    "bytecode==0.17.0",
+    "click==8.5.1",
+    "colorama==0.4.6",
+    "coverage==7.18.0",
+    "dill==0.4.1",
+    "docstring_parser==0.18.0",
+    "iniconfig==2.3.1",
+    "Jinja2==3.1.6",
+    "libcst==1.9.0",
+    "markdown-it-py==4.3.0",
+    "MarkupSafe==3.0.4",
+    "mdurl==0.1.2",
+    "multiprocess==0.70.19",
+    "mypy_extensions==1.2.0",
+    "networkx==3.7",
+    "packaging==26.4",
+    "pathspec==1.1.1",
+    "platformdirs==4.14.9",
+    "pluggy==1.7.0",
+    "psutil==7.2.2",
+    "Pygments==2.21.0",
+    "pynguin==0.48.0",
+    "pytest==8.4.2",
+    "pytokens==0.4.1",
+    "PyYAML-ft==8.0.0",
+    "rich==14.3.4",
+    "rstr==3.2.2",
+    "setuptools==80.10.2",
+    "simple-parsing==0.1.9",
+    "toml==0.10.2",
+    "typeshed_client==2.15.0",
+    "typing_extensions==4.16.0"
+  ],
+  "evaluator_sha256": "0053e6db92b07abe285e64b78af22481564c37ced1599a756934ea8ed6a55448",
+  "maximum_iterations": 100,
+  "python_hash_seed": 0
+}
